@@ -1,0 +1,2 @@
+import {prepareChunk} from './chunk-v183.mjs';
+self.onmessage=({data:k})=>{const t=performance.now();try{const result=prepareChunk(k),transfer=[];for(const part of [...result.parts,...result.parts[0].bands,result.markings]){for(const name of ['pos','uv','color','normal','idx'])if(part[name]){const C=name==='idx'?Uint32Array:Float32Array;part[name]=part[name] instanceof C?part[name]:new C(part[name]);transfer.push(part[name].buffer);}}self.postMessage({k,result,ms:performance.now()-t},transfer);}catch(e){self.postMessage({k,error:String(e)});}};

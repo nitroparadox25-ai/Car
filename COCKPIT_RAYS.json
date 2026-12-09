@@ -1,0 +1,89 @@
+{
+  "status": "PASS: GLB body ray checks; not cockpit screenshot validation",
+  "results": [
+    {
+      "car": "supercharged-street-machine",
+      "eye": [
+        0.37,
+        1.2021054124832153,
+        -0.18
+      ],
+      "firstForwardSurface": {
+        "material": "Glass",
+        "distance": 0.4256542229227237
+      },
+      "clearRays": 4,
+      "totalRays": 4
+    },
+    {
+      "car": "widebody-drift-coupe",
+      "eye": [
+        0.34,
+        1.1023877954483032,
+        -0.21
+      ],
+      "firstForwardSurface": {
+        "material": "Glass",
+        "distance": 0.49226536741662297
+      },
+      "clearRays": 4,
+      "totalRays": 4
+    },
+    {
+      "car": "soft-top-4x4",
+      "eye": [
+        0.42,
+        1.7118837490081789,
+        0.010000000000000009
+      ],
+      "firstForwardSurface": {
+        "material": "Glass",
+        "distance": 0.4693515763491687
+      },
+      "clearRays": 4,
+      "totalRays": 4
+    },
+    {
+      "car": "wedge-supercar",
+      "eye": [
+        0.35,
+        0.9706655836105347,
+        0.06
+      ],
+      "firstForwardSurface": {
+        "material": "Glass",
+        "distance": 0.40890854034650576
+      },
+      "clearRays": 4,
+      "totalRays": 4
+    },
+    {
+      "car": "crew-cab-pickup",
+      "eye": [
+        0.42,
+        1.7203236675262452,
+        0.010000000000000009
+      ],
+      "firstForwardSurface": {
+        "material": "Glass",
+        "distance": 0.46439850409962524
+      },
+      "clearRays": 4,
+      "totalRays": 4
+    },
+    {
+      "car": "super-saloon",
+      "eye": [
+        0.36,
+        1.2233865356445313,
+        -0.06
+      ],
+      "firstForwardSurface": {
+        "material": "Glass",
+        "distance": 0.3417367892530204
+      },
+      "clearRays": 4,
+      "totalRays": 4
+    }
+  ]
+}

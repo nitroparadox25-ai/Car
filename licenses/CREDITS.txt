@@ -1,0 +1,7 @@
+Six unmodified GLB car assets by vinish.dev — https://vinish.dev/free-3d-models/ — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ : Super Saloon, Widebody Drift Coupe, Supercharged Street Machine, Wedge Supercar, Soft-Top 4x4, Crew Cab Pickup. Original embedded metadata retained. Runtime poses and rendering differ from original presentation.
+Three.js r187, MIT, see THREE-MIT.txt. HDRLoader by Three.js contributors under MIT.
+Poly Haven textures Asphalt 01, Leafy Grass, Rocky Trail, Forest Floor, Bark Brown 01 and Spruit Sunrise HDRI are CC0. See photographs.json and HDRI-source.txt for provenance. Grass and asphalt textures were recolored, packed normals unpacked and resized in the earlier source pipeline. No proprietary game assets included.
+
+Mud Forest base colour and packed normal/roughness from the previously supplied Highland environment, Poly Haven CC0; original source URLs in photographs.json. Normal and roughness unpacked into separate maps for V7.
+
+Grand Tour additions: original generated livery texture designs (make-liveries.py); no franchise logos or copied commercial livery artwork. Home cover uses a cropped user-supplied screenshot of the existing Verdant Roads game. Additional HDR presets and velocity-aligned weather were adapted from the user-provided VERDANT_V8_Complete(1).zip reference; original procedural bake script retained. Existing vehicle CC BY 4.0 attribution and engine licenses above remain applicable.

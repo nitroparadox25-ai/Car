@@ -1,0 +1,16 @@
+{
+  "name": "verdant-roads-grand-tour",
+  "version": "19.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "jolt-physics": "1.1.2",
+    "three": "0.187.0"
+  },
+  "scripts": {
+    "setup": "node setup.mjs",
+    "test": "node test-grandtour.mjs && node test-jolt.mjs && node test-ride-v11.mjs && node test-v18.mjs && node test-v186.mjs && node test-rooms.mjs",
+    "test:physics": "node test-jolt.mjs && node test-ride-v9.mjs && node test-ride-v11.mjs",
+    "start": "node server.mjs"
+  }
+}

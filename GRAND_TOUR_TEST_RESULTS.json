@@ -1,0 +1,501 @@
+{
+  "physics": [
+    {
+      "car": "supercharged-street-machine",
+      "surface": 0,
+      "sport": {
+        "entryKmh": 51.8605675387818,
+        "exitKmh": 44.94122110409655,
+        "peakRearSlip": 0.3107518255710602,
+        "peakSideslipDeg": 3.7026875659237493
+      },
+      "drift": {
+        "entryKmh": 51.9247658882807,
+        "exitKmh": 42.01008508840752,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 4.408281085913933
+      }
+    },
+    {
+      "car": "widebody-drift-coupe",
+      "surface": 0,
+      "sport": {
+        "entryKmh": 51.45147478516552,
+        "exitKmh": 44.863867724981645,
+        "peakRearSlip": 0.17963792383670807,
+        "peakSideslipDeg": 3.4782977141236344
+      },
+      "drift": {
+        "entryKmh": 53.033162812676196,
+        "exitKmh": 38.91026496922429,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 9.68932766954291
+      }
+    },
+    {
+      "car": "soft-top-4x4",
+      "surface": 0,
+      "sport": {
+        "entryKmh": 45.47438123148808,
+        "exitKmh": 34.738585595092005,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 3.9541975690123703
+      },
+      "drift": {
+        "entryKmh": 45.49051072995154,
+        "exitKmh": 31.90432872102333,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 5.735383907171615
+      }
+    },
+    {
+      "car": "wedge-supercar",
+      "surface": 0,
+      "sport": {
+        "entryKmh": 52.72181372654516,
+        "exitKmh": 47.282471148329506,
+        "peakRearSlip": 0.12417544424533844,
+        "peakSideslipDeg": 3.1747816427151854
+      },
+      "drift": {
+        "entryKmh": 53.655707015691405,
+        "exitKmh": 41.729292193286554,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 10.03702843751268
+      }
+    },
+    {
+      "car": "crew-cab-pickup",
+      "surface": 0,
+      "sport": {
+        "entryKmh": 49.6715068125623,
+        "exitKmh": 39.98101690028266,
+        "peakRearSlip": 0.6755043864250183,
+        "peakSideslipDeg": 4.521213920561035
+      },
+      "drift": {
+        "entryKmh": 49.66990434473176,
+        "exitKmh": 37.36576214511998,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 6.588426922511092
+      }
+    },
+    {
+      "car": "super-saloon",
+      "surface": 0,
+      "sport": {
+        "entryKmh": 51.22882479492236,
+        "exitKmh": 42.570638563647805,
+        "peakRearSlip": 0.4446598291397095,
+        "peakSideslipDeg": 4.05334393037243
+      },
+      "drift": {
+        "entryKmh": 51.2324441902842,
+        "exitKmh": 37.91752781286706,
+        "peakRearSlip": 1.6798722743988037,
+        "peakSideslipDeg": 4.561411043723777
+      }
+    },
+    {
+      "car": "supercharged-street-machine",
+      "surface": 1,
+      "sport": {
+        "entryKmh": 65.75860644760732,
+        "exitKmh": 67.65857406997743,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 2.0776517308002114
+      },
+      "drift": {
+        "entryKmh": 65.61859897887113,
+        "exitKmh": 60.25379959186797,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 9.746489450798324
+      }
+    },
+    {
+      "car": "widebody-drift-coupe",
+      "surface": 1,
+      "sport": {
+        "entryKmh": 69.69625664147082,
+        "exitKmh": 70.32153644893266,
+        "peakRearSlip": 0.8163868188858032,
+        "peakSideslipDeg": 1.6696740209832555
+      },
+      "drift": {
+        "entryKmh": 69.59514057024076,
+        "exitKmh": 64.81740340258635,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 7.7745839789158895
+      }
+    },
+    {
+      "car": "soft-top-4x4",
+      "surface": 1,
+      "sport": {
+        "entryKmh": 51.13154081474209,
+        "exitKmh": 41.202746778269976,
+        "peakRearSlip": 0.7439724206924438,
+        "peakSideslipDeg": 3.478826279116597
+      },
+      "drift": {
+        "entryKmh": 51.12662089931797,
+        "exitKmh": 39.961043187332464,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 7.1003624589873455
+      }
+    },
+    {
+      "car": "wedge-supercar",
+      "surface": 1,
+      "sport": {
+        "entryKmh": 84.5115253863539,
+        "exitKmh": 85.51017014815899,
+        "peakRearSlip": 0.08089795708656311,
+        "peakSideslipDeg": 0.940056053062718
+      },
+      "drift": {
+        "entryKmh": 84.40232055085353,
+        "exitKmh": 64.00288362538991,
+        "peakRearSlip": 1.4866085052490234,
+        "peakSideslipDeg": 23.95670852220984
+      }
+    },
+    {
+      "car": "crew-cab-pickup",
+      "surface": 1,
+      "sport": {
+        "entryKmh": 55.624338627400526,
+        "exitKmh": 45.98995648276488,
+        "peakRearSlip": 0.6724990606307983,
+        "peakSideslipDeg": 3.8586613486255437
+      },
+      "drift": {
+        "entryKmh": 55.622636229557564,
+        "exitKmh": 45.380457353807195,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 5.004819725482088
+      }
+    },
+    {
+      "car": "super-saloon",
+      "surface": 1,
+      "sport": {
+        "entryKmh": 61.795809103965254,
+        "exitKmh": 52.72998202418668,
+        "peakRearSlip": 0.8354713320732117,
+        "peakSideslipDeg": 2.942622266054885
+      },
+      "drift": {
+        "entryKmh": 61.798102527836164,
+        "exitKmh": 49.66445266487914,
+        "peakRearSlip": 2.031186103820801,
+        "peakSideslipDeg": 8.582582528501678
+      }
+    },
+    {
+      "car": "supercharged-street-machine",
+      "surface": 2,
+      "sport": {
+        "entryKmh": 60.91550815984056,
+        "exitKmh": 61.22043208126705,
+        "peakRearSlip": 0.21707355976104736,
+        "peakSideslipDeg": 2.20224613001175
+      },
+      "drift": {
+        "entryKmh": 58.55765186613882,
+        "exitKmh": 49.42166009092363,
+        "peakRearSlip": 1.0708539485931396,
+        "peakSideslipDeg": 8.02794324254082
+      }
+    },
+    {
+      "car": "widebody-drift-coupe",
+      "surface": 2,
+      "sport": {
+        "entryKmh": 68.15338869886924,
+        "exitKmh": 63.22366185823304,
+        "peakRearSlip": 0.09295006096363068,
+        "peakSideslipDeg": 1.8268822917478806
+      },
+      "drift": {
+        "entryKmh": 65.42175127996967,
+        "exitKmh": 64.0018046079512,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 10.827592776779317
+      }
+    },
+    {
+      "car": "soft-top-4x4",
+      "surface": 2,
+      "sport": {
+        "entryKmh": 48.78333755936773,
+        "exitKmh": 39.12950076092775,
+        "peakRearSlip": 0.9606785178184509,
+        "peakSideslipDeg": 3.5928534207728853
+      },
+      "drift": {
+        "entryKmh": 48.78664930127634,
+        "exitKmh": 37.447379742476535,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 5.745459281475529
+      }
+    },
+    {
+      "car": "wedge-supercar",
+      "surface": 2,
+      "sport": {
+        "entryKmh": 82.01111701915693,
+        "exitKmh": 80.94602379997337,
+        "peakRearSlip": 0.6962753534317017,
+        "peakSideslipDeg": 1.0346170037857383
+      },
+      "drift": {
+        "entryKmh": 77.64968831612329,
+        "exitKmh": 60.84542547908513,
+        "peakRearSlip": 0.9454676508903503,
+        "peakSideslipDeg": 23.77122213312774
+      }
+    },
+    {
+      "car": "crew-cab-pickup",
+      "surface": 2,
+      "sport": {
+        "entryKmh": 53.20238177469198,
+        "exitKmh": 44.19446827537336,
+        "peakRearSlip": 0.6571227312088013,
+        "peakSideslipDeg": 4.011762504959026
+      },
+      "drift": {
+        "entryKmh": 53.20080076278368,
+        "exitKmh": 42.51758941137859,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 5.3407931523065555
+      }
+    },
+    {
+      "car": "super-saloon",
+      "surface": 2,
+      "sport": {
+        "entryKmh": 60.910291055173744,
+        "exitKmh": 57.63323043682456,
+        "peakRearSlip": 0.17431260645389557,
+        "peakSideslipDeg": 2.5282167510421005
+      },
+      "drift": {
+        "entryKmh": 60.78268858693589,
+        "exitKmh": 49.03093450332751,
+        "peakRearSlip": 1.9729288816452026,
+        "peakSideslipDeg": 8.81672227930817
+      }
+    },
+    {
+      "car": "supercharged-street-machine",
+      "surface": 3,
+      "sport": {
+        "entryKmh": 28.81831675966113,
+        "exitKmh": 15.538798793100234,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 16.218013515585703
+      },
+      "drift": {
+        "entryKmh": 29.190653173229908,
+        "exitKmh": 20.579629539647545,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 17.163782712629878
+      }
+    },
+    {
+      "car": "widebody-drift-coupe",
+      "surface": 3,
+      "sport": {
+        "entryKmh": 28.152852844716016,
+        "exitKmh": 16.810357700983467,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 12.416583062076239
+      },
+      "drift": {
+        "entryKmh": 28.341500619863613,
+        "exitKmh": 20.240852795135552,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 15.662856848587449
+      }
+    },
+    {
+      "car": "soft-top-4x4",
+      "surface": 3,
+      "sport": {
+        "entryKmh": 39.75739068468907,
+        "exitKmh": 28.89354172735537,
+        "peakRearSlip": 0.3669140934944153,
+        "peakSideslipDeg": 5.155908697641806
+      },
+      "drift": {
+        "entryKmh": 39.76197881265004,
+        "exitKmh": 24.84077921449086,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 8.730527241010165
+      }
+    },
+    {
+      "car": "wedge-supercar",
+      "surface": 3,
+      "sport": {
+        "entryKmh": 28.962452271777906,
+        "exitKmh": 18.621334364912645,
+        "peakRearSlip": 0.7932639718055725,
+        "peakSideslipDeg": 10.265591136726163
+      },
+      "drift": {
+        "entryKmh": 28.997934109534633,
+        "exitKmh": 21.711790398620142,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 12.780082080571608
+      }
+    },
+    {
+      "car": "crew-cab-pickup",
+      "surface": 3,
+      "sport": {
+        "entryKmh": 38.332011432870836,
+        "exitKmh": 25.19120111115453,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 8.710500137047081
+      },
+      "drift": {
+        "entryKmh": 38.33392651213439,
+        "exitKmh": 21.005415124736484,
+        "peakRearSlip": 1.9897476434707642,
+        "peakSideslipDeg": 18.791676571633335
+      }
+    },
+    {
+      "car": "super-saloon",
+      "surface": 3,
+      "sport": {
+        "entryKmh": 28.085611034942968,
+        "exitKmh": 17.774407315937406,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 14.507934760291672
+      },
+      "drift": {
+        "entryKmh": 28.086230041983402,
+        "exitKmh": 20.171044124005693,
+        "peakRearSlip": 1,
+        "peakSideslipDeg": 15.910481035302862
+      }
+    }
+  ],
+  "liveries": [
+    {
+      "car": "supercharged-street-machine",
+      "paintMeshes": 2,
+      "projectedVertices": 18392,
+      "designs": 5
+    },
+    {
+      "car": "widebody-drift-coupe",
+      "paintMeshes": 1,
+      "projectedVertices": 14911,
+      "designs": 5
+    },
+    {
+      "car": "soft-top-4x4",
+      "paintMeshes": 1,
+      "projectedVertices": 20838,
+      "designs": 5
+    },
+    {
+      "car": "wedge-supercar",
+      "paintMeshes": 1,
+      "projectedVertices": 14705,
+      "designs": 5
+    },
+    {
+      "car": "crew-cab-pickup",
+      "paintMeshes": 1,
+      "projectedVertices": 23144,
+      "designs": 5
+    },
+    {
+      "car": "super-saloon",
+      "paintMeshes": 1,
+      "projectedVertices": 17179,
+      "designs": 5
+    }
+  ],
+  "skies": [
+    {
+      "preset": "Afternoon",
+      "kind": "sky",
+      "w": 1024,
+      "h": 512
+    },
+    {
+      "preset": "Afternoon",
+      "kind": "env",
+      "w": 512,
+      "h": 256
+    },
+    {
+      "preset": "Golden hour",
+      "kind": "sky",
+      "w": 1024,
+      "h": 512
+    },
+    {
+      "preset": "Golden hour",
+      "kind": "env",
+      "w": 512,
+      "h": 256
+    },
+    {
+      "preset": "Midday",
+      "kind": "sky",
+      "w": 1024,
+      "h": 512
+    },
+    {
+      "preset": "Midday",
+      "kind": "env",
+      "w": 512,
+      "h": 256
+    },
+    {
+      "preset": "Overcast",
+      "kind": "sky",
+      "w": 1024,
+      "h": 512
+    },
+    {
+      "preset": "Overcast",
+      "kind": "env",
+      "w": 512,
+      "h": 256
+    },
+    {
+      "preset": "Dusk",
+      "kind": "sky",
+      "w": 1024,
+      "h": 512
+    },
+    {
+      "preset": "Dusk",
+      "kind": "env",
+      "w": 512,
+      "h": 256
+    },
+    {
+      "preset": "Night",
+      "kind": "sky",
+      "w": 1024,
+      "h": 512
+    },
+    {
+      "preset": "Night",
+      "kind": "env",
+      "w": 512,
+      "h": 256
+    }
+  ],
+  "status": "PASS"
+}

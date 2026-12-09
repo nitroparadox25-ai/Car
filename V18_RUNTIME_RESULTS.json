@@ -1,0 +1,303 @@
+{
+  "status": "PASS: real Jolt steering direction and wet surface friction; static mirrors and wipers; individually fitted instrument clusters and frame metrics",
+  "cars": [
+    {
+      "id": "supercharged-street-machine",
+      "steeringNode": "Steering_Wheel",
+      "tilt": 21.99999999999999,
+      "left": {
+        "command": -0.10475770830527978,
+        "visualScreenRightMm": -117.59389313674599,
+        "physicalYawDeg": 2.547764323697881
+      },
+      "right": {
+        "command": 0.05775062735538672,
+        "visualScreenRightMm": 67.92228996855334,
+        "physicalYawDeg": -1.915643451209379
+      },
+      "wipers": [
+        {
+          "pivot": [
+            0.0553926934953779,
+            1.0352087244391441,
+            0.6277167573571205
+          ],
+          "triangles": 208
+        },
+        {
+          "pivot": [
+            -0.45091752521693707,
+            1.0271401181817055,
+            0.5921439975500107
+          ],
+          "triangles": 208
+        }
+      ],
+      "cockpitScreens": 1,
+      "mirrorMeshes": 1,
+      "cluster": {
+        "width": 0.2327159923315048,
+        "height": 0.08084003567695618,
+        "center": [
+          0.35999999940395355,
+          0.9540000259876251,
+          0.290800005197525
+        ],
+        "sourceWidth": 0.27059999108314514,
+        "sourceHeight": 0.09400004148483276
+      },
+      "equipmentGeometryInstantiated": true,
+      "liveMirrorSurfaces": 0
+    },
+    {
+      "id": "widebody-drift-coupe",
+      "steeringNode": "Steering_Wheel",
+      "tilt": 20.000000000000025,
+      "left": {
+        "command": -0.10105089036705292,
+        "visualScreenRightMm": -113.96704761831138,
+        "physicalYawDeg": 2.689835311951098
+      },
+      "right": {
+        "command": 0.05677596044170831,
+        "visualScreenRightMm": 66.821048738135,
+        "physicalYawDeg": -2.099730736666177
+      },
+      "wipers": [
+        {
+          "pivot": [
+            0.054219561512582004,
+            0.9168797694146633,
+            0.6860280409455299
+          ],
+          "triangles": 208
+        },
+        {
+          "pivot": [
+            -0.4416204411536455,
+            0.9057170823216438,
+            0.6520229838788509
+          ],
+          "triangles": 208
+        }
+      ],
+      "cockpitScreens": 1,
+      "mirrorMeshes": 1,
+      "cluster": {
+        "width": 0.2327159923315048,
+        "height": 0.08084003567695618,
+        "center": [
+          0.35999999940395355,
+          0.8540000021457672,
+          0.26080000400543213
+        ],
+        "sourceWidth": 0.27059999108314514,
+        "sourceHeight": 0.09400004148483276
+      },
+      "equipmentGeometryInstantiated": true,
+      "liveMirrorSurfaces": 0
+    },
+    {
+      "id": "soft-top-4x4",
+      "steeringNode": "Steering_Wheel",
+      "tilt": 28,
+      "left": {
+        "command": -0.16610856690933176,
+        "visualScreenRightMm": -167.93140298489848,
+        "physicalYawDeg": 3.1414478762522067
+      },
+      "right": {
+        "command": 0.07820400660520976,
+        "visualScreenRightMm": 90.43886548922734,
+        "physicalYawDeg": -2.233588064904836
+      },
+      "wipers": [
+        {
+          "pivot": [
+            0.09795529954135418,
+            1.2543433234095573,
+            0.7721629440784454
+          ],
+          "triangles": 208
+        },
+        {
+          "pivot": [
+            -0.5633694157004356,
+            1.305966965854168,
+            0.7125408016145229
+          ],
+          "triangles": 208
+        }
+      ],
+      "cockpitScreens": 1,
+      "mirrorMeshes": 1,
+      "cluster": {
+        "width": 0.2327159923315048,
+        "height": 0.08083998441696166,
+        "center": [
+          0.35999999940395355,
+          1.1904999890327455,
+          0.48080000281333923
+        ],
+        "sourceWidth": 0.27059999108314514,
+        "sourceHeight": 0.09399998188018799
+      },
+      "equipmentGeometryInstantiated": true,
+      "liveMirrorSurfaces": 0
+    },
+    {
+      "id": "wedge-supercar",
+      "steeringNode": "Steering_Wheel",
+      "tilt": 17.999999999999968,
+      "left": {
+        "command": -0.0712207403742071,
+        "visualScreenRightMm": -82.88746457275168,
+        "physicalYawDeg": 2.4570147967579103
+      },
+      "right": {
+        "command": 0.04095457437498371,
+        "visualScreenRightMm": 48.65239666150665,
+        "physicalYawDeg": -1.8038865586285964
+      },
+      "wipers": [
+        {
+          "pivot": [
+            -0.01773631782270968,
+            0.803860817104578,
+            1.0139571204781532
+          ],
+          "triangles": 208
+        }
+      ],
+      "cockpitScreens": 1,
+      "mirrorMeshes": 1,
+      "cluster": {
+        "width": 0.2327159923315048,
+        "height": 0.08083998441696166,
+        "center": [
+          0.35999999940395355,
+          0.7490000128746033,
+          0.5407999753952026
+        ],
+        "sourceWidth": 0.27059999108314514,
+        "sourceHeight": 0.09399998188018799
+      },
+      "equipmentGeometryInstantiated": true,
+      "liveMirrorSurfaces": 0
+    },
+    {
+      "id": "crew-cab-pickup",
+      "steeringNode": "Steering_Wheel",
+      "tilt": 28,
+      "left": {
+        "command": -0.1861098787821172,
+        "visualScreenRightMm": -179.72798517518177,
+        "physicalYawDeg": 2.9751688737573927
+      },
+      "right": {
+        "command": 0.11215792235297033,
+        "visualScreenRightMm": 124.65872544914708,
+        "physicalYawDeg": -2.3924854872531904
+      },
+      "wipers": [
+        {
+          "pivot": [
+            0.09795529907569289,
+            1.2543432787060738,
+            0.7721629440784454
+          ],
+          "triangles": 208
+        },
+        {
+          "pivot": [
+            -0.5633694157004356,
+            1.3059669584035873,
+            0.7125408053398132
+          ],
+          "triangles": 208
+        }
+      ],
+      "cockpitScreens": 1,
+      "mirrorMeshes": 1,
+      "cluster": {
+        "width": 0.2327159923315048,
+        "height": 0.08083998441696166,
+        "center": [
+          0.35999999940395355,
+          1.1489999890327454,
+          0.48080000281333923
+        ],
+        "sourceWidth": 0.27059999108314514,
+        "sourceHeight": 0.09399998188018799
+      },
+      "equipmentGeometryInstantiated": true,
+      "liveMirrorSurfaces": 0
+    },
+    {
+      "id": "super-saloon",
+      "steeringNode": "Steering_Wheel",
+      "tilt": 21.99999999999999,
+      "left": {
+        "command": -0.128266619096826,
+        "visualScreenRightMm": -139.16956273829732,
+        "physicalYawDeg": 2.9575008974296475
+      },
+      "right": {
+        "command": 0.07282414475829,
+        "visualScreenRightMm": 84.63466925673374,
+        "physicalYawDeg": -2.227026473708448
+      },
+      "wipers": [
+        {
+          "pivot": [
+            0.055661802529357374,
+            1.0074089914560318,
+            0.7701241970062256
+          ],
+          "triangles": 208
+        },
+        {
+          "pivot": [
+            -0.46960822492837906,
+            0.995640441775322,
+            0.7361440621316433
+          ],
+          "triangles": 208
+        }
+      ],
+      "cockpitScreens": 1,
+      "mirrorMeshes": 1,
+      "cluster": {
+        "width": 0.2327159923315048,
+        "height": 0.08083998441696166,
+        "center": [
+          0.35999999940395355,
+          0.9440000057220459,
+          0.42080000042915344
+        ],
+        "sourceWidth": 0.27059999108314514,
+        "sourceHeight": 0.09399998188018799
+      },
+      "equipmentGeometryInstantiated": true,
+      "liveMirrorSurfaces": 0
+    }
+  ],
+  "wet": [
+    {
+      "surface": 0,
+      "wet": 0.8199999928474426
+    },
+    {
+      "surface": 1,
+      "wet": 0.75
+    },
+    {
+      "surface": 2,
+      "wet": 0.800000011920929
+    },
+    {
+      "surface": 3,
+      "wet": 0.699999988079071
+    }
+  ]
+}

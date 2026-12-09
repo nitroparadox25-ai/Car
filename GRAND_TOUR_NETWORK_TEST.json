@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "players": [
+    {
+      "name": "PC",
+      "gates": 8,
+      "finishMs": 14357
+    },
+    {
+      "name": "Mobile",
+      "gates": 8,
+      "finishMs": 14357
+    }
+  ],
+  "poseUpdates": 242,
+  "transport": "Actual HTTP POST and two SSE streams",
+  "checks": [
+    "room creation",
+    "room join",
+    "room capacity",
+    "private tokens",
+    "host-only invitation",
+    "accept countdown",
+    "invalid grid rejection",
+    "teleport rejection",
+    "ordered checkpoint progression",
+    "finish results"
+  ]
+}

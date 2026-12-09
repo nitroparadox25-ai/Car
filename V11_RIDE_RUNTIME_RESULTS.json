@@ -1,0 +1,155 @@
+{
+  "status": "PASS: six-car actual WASM controlled manoeuvres",
+  "tests": [
+    {
+      "car": "supercharged-street-machine",
+      "right": {
+        "g": 0.5648912857857773,
+        "roll": 1.4593735825542966,
+        "travel": 40.64349288741747,
+        "speed": 49.43990932796774,
+        "contactFraction": 1
+      },
+      "left": {
+        "g": 0.5648837371323872,
+        "roll": 1.459691051375528,
+        "travel": 40.652084052562714,
+        "speed": 49.43963039831054,
+        "contactFraction": 1
+      },
+      "squatMm": 139.31681588292122,
+      "diveMm": 169.5580780506134,
+      "bump": {
+        "heightMm": 50,
+        "leftFrontPeakMm": 45.509450137615204,
+        "rightFrontPeakMm": 12.906327843666077,
+        "recoveryHeaveRangeMm": 0.22470951080322266
+      }
+    },
+    {
+      "car": "widebody-drift-coupe",
+      "right": {
+        "g": 0.6031873782158669,
+        "roll": 0.8133760310794345,
+        "travel": 23.30887998143832,
+        "speed": 49.257706478886455,
+        "contactFraction": 1
+      },
+      "left": {
+        "g": 0.6031855289586034,
+        "roll": 0.8134819706310868,
+        "travel": 23.31181911130746,
+        "speed": 49.257710876534645,
+        "contactFraction": 1
+      },
+      "squatMm": 92.11637079715729,
+      "diveMm": 129.34576347470284,
+      "bump": {
+        "heightMm": 50,
+        "leftFrontPeakMm": 39.045222103595734,
+        "rightFrontPeakMm": 13.49744200706482,
+        "recoveryHeaveRangeMm": 0.17577409744262695
+      }
+    },
+    {
+      "car": "soft-top-4x4",
+      "right": {
+        "g": 0.49383997122056095,
+        "roll": 2.688916751705484,
+        "travel": 74.1377267241478,
+        "speed": 49.299766299579765,
+        "contactFraction": 1
+      },
+      "left": {
+        "g": 0.4938467785633543,
+        "roll": 2.68849271275175,
+        "travel": 74.12471026182175,
+        "speed": 49.29966788798851,
+        "contactFraction": 1
+      },
+      "squatMm": 167.17679053544998,
+      "diveMm": 228.69319468736649,
+      "bump": {
+        "heightMm": 50,
+        "leftFrontPeakMm": 42.234987020492554,
+        "rightFrontPeakMm": 4.949018359184265,
+        "recoveryHeaveRangeMm": 0.06347894668579102
+      }
+    },
+    {
+      "car": "wedge-supercar",
+      "right": {
+        "g": 0.6875525815524864,
+        "roll": 0.42447637136351346,
+        "travel": 12.261823217074076,
+        "speed": 49.3425604831626,
+        "contactFraction": 1
+      },
+      "left": {
+        "g": 0.6875522636030699,
+        "roll": 0.4243391593877514,
+        "travel": 12.258000249663988,
+        "speed": 49.34263096390681,
+        "contactFraction": 1
+      },
+      "squatMm": 62.88488209247589,
+      "diveMm": 81.51191100478172,
+      "bump": {
+        "heightMm": 50,
+        "leftFrontPeakMm": 41.69344902038574,
+        "rightFrontPeakMm": 16.64017140865326,
+        "recoveryHeaveRangeMm": 0.30103325843811035
+      }
+    },
+    {
+      "car": "crew-cab-pickup",
+      "right": {
+        "g": 0.5200638779891663,
+        "roll": 2.0917991944742513,
+        "travel": 57.64775191744169,
+        "speed": 49.30017193041759,
+        "contactFraction": 1
+      },
+      "left": {
+        "g": 0.5200683088256042,
+        "roll": 2.091265714707084,
+        "travel": 57.632465809583664,
+        "speed": 49.30004099896043,
+        "contactFraction": 1
+      },
+      "squatMm": 133.8389553129673,
+      "diveMm": 144.73163336515427,
+      "bump": {
+        "heightMm": 50,
+        "leftFrontPeakMm": 45.10347545146942,
+        "rightFrontPeakMm": 15.109807252883911,
+        "recoveryHeaveRangeMm": 0.12105703353881836
+      }
+    },
+    {
+      "car": "super-saloon",
+      "right": {
+        "g": 0.6219839072408462,
+        "roll": 1.0492528253562823,
+        "travel": 29.304748276869457,
+        "speed": 49.26000589748392,
+        "contactFraction": 1
+      },
+      "left": {
+        "g": 0.6219749700384468,
+        "roll": 1.0497794519979762,
+        "travel": 29.319622466961544,
+        "speed": 49.26008270552889,
+        "contactFraction": 1
+      },
+      "squatMm": 83.33320170640945,
+      "diveMm": 124.4734600186348,
+      "bump": {
+        "heightMm": 50,
+        "leftFrontPeakMm": 38.19584101438522,
+        "rightFrontPeakMm": 16.53999090194702,
+        "recoveryHeaveRangeMm": 0.110626220703125
+      }
+    }
+  ]
+}

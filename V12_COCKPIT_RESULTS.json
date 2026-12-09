@@ -1,0 +1,191 @@
+{
+  "status": "Geometry ray calibration; not GPU screenshot validation",
+  "results": [
+    {
+      "id": "supercharged-street-machine",
+      "oldEye": [
+        0.37,
+        1.2021054124832153,
+        -0.18
+      ],
+      "steeringCenter": [
+        0.37,
+        0.8,
+        0.13
+      ],
+      "bodyTranslation": [
+        0,
+        0,
+        0
+      ],
+      "eye": [
+        0.37,
+        1.1521054124832153,
+        -0.33999999999999997
+      ],
+      "pitch": 7,
+      "fov": 66,
+      "clear": 9,
+      "score": 69.85371984988541,
+      "steeringNDC": -0.8832850187643236,
+      "steeringTopNDC": -0.27208988337876144,
+      "windshieldDistance": 0.6651634715227951,
+      "rearClearance": 0.23247264772853005
+    },
+    {
+      "id": "widebody-drift-coupe",
+      "oldEye": [
+        0.34,
+        1.1023877954483032,
+        -0.21
+      ],
+      "steeringCenter": [
+        0.34,
+        0.69,
+        0.1
+      ],
+      "bodyTranslation": [
+        0,
+        0,
+        0
+      ],
+      "eye": [
+        0.34,
+        1.0523877954483032,
+        -0.37
+      ],
+      "pitch": 7,
+      "fov": 66,
+      "clear": 9,
+      "score": 69.62486164558754,
+      "steeringNDC": -0.9118922943015574,
+      "steeringTopNDC": -0.3692950428478242,
+      "windshieldDistance": 0.7243711392792873,
+      "rearClearance": 0.2355614859556976
+    },
+    {
+      "id": "soft-top-4x4",
+      "oldEye": [
+        0.42,
+        1.7118837490081789,
+        0.010000000000000009
+      ],
+      "steeringCenter": [
+        0.42,
+        1,
+        0.32
+      ],
+      "bodyTranslation": [
+        0,
+        0.04149999999999998,
+        0
+      ],
+      "eye": [
+        0.42,
+        1.501883749008179,
+        -0.33
+      ],
+      "pitch": 10,
+      "fov": 66,
+      "clear": 9,
+      "score": 70.52989019941315,
+      "steeringNDC": -0.8075137250733578,
+      "steeringTopNDC": -0.41813068967594835,
+      "windshieldDistance": 0.9481556801914504,
+      "rearClearance": 0.10432516410658005
+    },
+    {
+      "id": "wedge-supercar",
+      "oldEye": [
+        0.35,
+        0.9706655836105347,
+        0.06
+      ],
+      "steeringCenter": [
+        0.35,
+        0.6,
+        0.37
+      ],
+      "bodyTranslation": [
+        0,
+        0,
+        0
+      ],
+      "eye": [
+        0.35,
+        0.9206655836105346,
+        0.019999999999999997
+      ],
+      "pitch": 7,
+      "fov": 72,
+      "clear": 8,
+      "score": 60.8271890960089,
+      "steeringNDC": -0.9816013629988868,
+      "steeringTopNDC": -0.3532120539390668,
+      "windshieldDistance": 0.5653892275259794,
+      "rearClearance": 0.49459514148735845
+    },
+    {
+      "id": "crew-cab-pickup",
+      "oldEye": [
+        0.42,
+        1.7203236675262452,
+        0.010000000000000009
+      ],
+      "steeringCenter": [
+        0.42,
+        1,
+        0.32
+      ],
+      "bodyTranslation": [
+        0,
+        0,
+        0
+      ],
+      "eye": [
+        0.42,
+        1.4703236675262452,
+        -0.33
+      ],
+      "pitch": 10,
+      "fov": 66,
+      "clear": 9,
+      "score": 70.81129486590493,
+      "steeringNDC": -0.7473381417618844,
+      "steeringTopNDC": -0.3518722322282438,
+      "windshieldDistance": 0.9422362979169798,
+      "rearClearance": 0.08361660885231043
+    },
+    {
+      "id": "super-saloon",
+      "oldEye": [
+        0.36,
+        1.2233865356445313,
+        -0.06
+      ],
+      "steeringCenter": [
+        0.36,
+        0.77,
+        0.25
+      ],
+      "bodyTranslation": [
+        0,
+        0,
+        0
+      ],
+      "eye": [
+        0.36,
+        1.1733865356445312,
+        -0.34
+      ],
+      "pitch": 7,
+      "fov": 66,
+      "clear": 9,
+      "score": 70.38520836955135,
+      "steeringNDC": -0.7968489538060812,
+      "steeringTopNDC": -0.3529815578516114,
+      "windshieldDistance": 0.7048358360755227,
+      "rearClearance": 0.23230169066273149
+    }
+  ]
+}

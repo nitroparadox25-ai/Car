@@ -1,0 +1,284 @@
+{
+  "supercharged-street-machine": [
+    {
+      "name": "Midnight pursuit",
+      "file": "assets/liveries/supercharged-street-machine-1.webp",
+      "colors": [
+        "#b61926",
+        "#11151b",
+        "#ff6321"
+      ]
+    },
+    {
+      "name": "Neon circuit",
+      "file": "assets/liveries/supercharged-street-machine-2.webp",
+      "colors": [
+        "#11151b",
+        "#b61926",
+        "#ff6321"
+      ]
+    },
+    {
+      "name": "Inferno",
+      "file": "assets/liveries/supercharged-street-machine-3.webp",
+      "colors": [
+        "#15191f",
+        "#e43a19",
+        "#ffbf35"
+      ]
+    },
+    {
+      "name": "Heritage rally",
+      "file": "assets/liveries/supercharged-street-machine-4.webp",
+      "colors": [
+        "#e8b75a",
+        "#11151b",
+        "#ff6321"
+      ]
+    },
+    {
+      "name": "Velocity strike",
+      "file": "assets/liveries/supercharged-street-machine-5.webp",
+      "colors": [
+        "#11151b",
+        "#b61926",
+        "#ff6321"
+      ]
+    }
+  ],
+  "widebody-drift-coupe": [
+    {
+      "name": "Midnight pursuit",
+      "file": "assets/liveries/widebody-drift-coupe-1.webp",
+      "colors": [
+        "#0e1624",
+        "#48207c",
+        "#e1f331"
+      ]
+    },
+    {
+      "name": "Neon circuit",
+      "file": "assets/liveries/widebody-drift-coupe-2.webp",
+      "colors": [
+        "#48207c",
+        "#0e1624",
+        "#e1f331"
+      ]
+    },
+    {
+      "name": "Inferno",
+      "file": "assets/liveries/widebody-drift-coupe-3.webp",
+      "colors": [
+        "#1c112e",
+        "#dd29a8",
+        "#ff8ad0"
+      ]
+    },
+    {
+      "name": "Heritage rally",
+      "file": "assets/liveries/widebody-drift-coupe-4.webp",
+      "colors": [
+        "#ee51a8",
+        "#48207c",
+        "#e1f331"
+      ]
+    },
+    {
+      "name": "Velocity strike",
+      "file": "assets/liveries/widebody-drift-coupe-5.webp",
+      "colors": [
+        "#48207c",
+        "#0e1624",
+        "#e1f331"
+      ]
+    }
+  ],
+  "soft-top-4x4": [
+    {
+      "name": "Midnight pursuit",
+      "file": "assets/liveries/soft-top-4x4-1.webp",
+      "colors": [
+        "#223629",
+        "#bd4917",
+        "#c8b28a"
+      ]
+    },
+    {
+      "name": "Neon circuit",
+      "file": "assets/liveries/soft-top-4x4-2.webp",
+      "colors": [
+        "#bd4917",
+        "#223629",
+        "#c8b28a"
+      ]
+    },
+    {
+      "name": "Inferno",
+      "file": "assets/liveries/soft-top-4x4-3.webp",
+      "colors": [
+        "#171d19",
+        "#d94814",
+        "#f4ac46"
+      ]
+    },
+    {
+      "name": "Heritage rally",
+      "file": "assets/liveries/soft-top-4x4-4.webp",
+      "colors": [
+        "#f7e0b0",
+        "#bd4917",
+        "#c8b28a"
+      ]
+    },
+    {
+      "name": "Velocity strike",
+      "file": "assets/liveries/soft-top-4x4-5.webp",
+      "colors": [
+        "#bd4917",
+        "#223629",
+        "#c8b28a"
+      ]
+    }
+  ],
+  "wedge-supercar": [
+    {
+      "name": "Midnight pursuit",
+      "file": "assets/liveries/wedge-supercar-1.webp",
+      "colors": [
+        "#172544",
+        "#c2c8cf",
+        "#ffbd25"
+      ]
+    },
+    {
+      "name": "Neon circuit",
+      "file": "assets/liveries/wedge-supercar-2.webp",
+      "colors": [
+        "#c2c8cf",
+        "#172544",
+        "#ffbd25"
+      ]
+    },
+    {
+      "name": "Inferno",
+      "file": "assets/liveries/wedge-supercar-3.webp",
+      "colors": [
+        "#151d2d",
+        "#2763d9",
+        "#83ddff"
+      ]
+    },
+    {
+      "name": "Heritage rally",
+      "file": "assets/liveries/wedge-supercar-4.webp",
+      "colors": [
+        "#de383a",
+        "#c2c8cf",
+        "#ffbd25"
+      ]
+    },
+    {
+      "name": "Velocity strike",
+      "file": "assets/liveries/wedge-supercar-5.webp",
+      "colors": [
+        "#c2c8cf",
+        "#172544",
+        "#ffbd25"
+      ]
+    }
+  ],
+  "crew-cab-pickup": [
+    {
+      "name": "Midnight pursuit",
+      "file": "assets/liveries/crew-cab-pickup-1.webp",
+      "colors": [
+        "#15242c",
+        "#591926",
+        "#e0852b"
+      ]
+    },
+    {
+      "name": "Neon circuit",
+      "file": "assets/liveries/crew-cab-pickup-2.webp",
+      "colors": [
+        "#591926",
+        "#15242c",
+        "#e0852b"
+      ]
+    },
+    {
+      "name": "Inferno",
+      "file": "assets/liveries/crew-cab-pickup-3.webp",
+      "colors": [
+        "#251318",
+        "#df2828",
+        "#ff9643"
+      ]
+    },
+    {
+      "name": "Heritage rally",
+      "file": "assets/liveries/crew-cab-pickup-4.webp",
+      "colors": [
+        "#d7d1bb",
+        "#591926",
+        "#e0852b"
+      ]
+    },
+    {
+      "name": "Velocity strike",
+      "file": "assets/liveries/crew-cab-pickup-5.webp",
+      "colors": [
+        "#591926",
+        "#15242c",
+        "#e0852b"
+      ]
+    }
+  ],
+  "super-saloon": [
+    {
+      "name": "Midnight pursuit",
+      "file": "assets/liveries/super-saloon-1.webp",
+      "colors": [
+        "#162a36",
+        "#135d48",
+        "#29c4b6"
+      ]
+    },
+    {
+      "name": "Neon circuit",
+      "file": "assets/liveries/super-saloon-2.webp",
+      "colors": [
+        "#135d48",
+        "#162a36",
+        "#29c4b6"
+      ]
+    },
+    {
+      "name": "Inferno",
+      "file": "assets/liveries/super-saloon-3.webp",
+      "colors": [
+        "#102b23",
+        "#13a889",
+        "#97f9bd"
+      ]
+    },
+    {
+      "name": "Heritage rally",
+      "file": "assets/liveries/super-saloon-4.webp",
+      "colors": [
+        "#e4b52b",
+        "#135d48",
+        "#29c4b6"
+      ]
+    },
+    {
+      "name": "Velocity strike",
+      "file": "assets/liveries/super-saloon-5.webp",
+      "colors": [
+        "#135d48",
+        "#162a36",
+        "#29c4b6"
+      ]
+    }
+  ]
+}

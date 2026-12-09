@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "cadence": [
+    {
+      "mode": "off",
+      "hz": 165,
+      "fps": 165,
+      "minIntervalMs": 5.916779722570936,
+      "maxIntervalMs": 6.204432379976424,
+      "targetFps": null,
+      "callbacks": 1650,
+      "rendered": 1650,
+      "intentionallySkipped": 0,
+      "rawCallbackIntervalBinsMs": {
+        "6": 1649
+      }
+    },
+    {
+      "mode": "82.5",
+      "hz": 165,
+      "fps": 82.5,
+      "minIntervalMs": 11.86877082588444,
+      "maxIntervalMs": 12.373643728653406,
+      "targetFps": 82.5,
+      "callbacks": 1650,
+      "rendered": 825,
+      "intentionallySkipped": 825,
+      "rawCallbackIntervalBinsMs": {
+        "6": 1649
+      }
+    },
+    {
+      "mode": "60",
+      "hz": 120,
+      "fps": 60,
+      "minIntervalMs": 16.414225371338944,
+      "maxIntervalMs": 16.919098274107455,
+      "targetFps": 60,
+      "callbacks": 1200,
+      "rendered": 600,
+      "intentionallySkipped": 600,
+      "rawCallbackIntervalBinsMs": {
+        "8": 1199
+      }
+    }
+  ],
+  "reflection": {
+    "mockFaces": 6,
+    "lightShadowFlagsFrozenAndRestored": true,
+    "onlyCompleteCapturePublished": true,
+    "previousTexturePreserved": true
+  },
+  "scope": "Synthetic callback cadence and actual Three.js object flags with mock renderer; not browser GPU validation."
+}

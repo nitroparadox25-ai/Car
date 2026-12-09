@@ -1,0 +1,132 @@
+{
+  "status": "integration tests passed; browser unverified",
+  "base": "V18.6",
+  "referenceZip": "VERDANT_V8_Complete(1).zip",
+  "referenceAnalysis": {
+    "lighting": "six paired HDR sky/environment assets and preset parameters imported",
+    "rain": "velocity aligned streaks, cockpit occlusion, water spray; smoke and dust removed",
+    "physics": "mode-aware reference inspected; V18.6 retained with new Sport/Ultra Drift assist and rear grip calibration",
+    "notImported": "older reference terrain streaming, collision mesh path and other changes not copied wholesale"
+  },
+  "unchangedSHA256": {
+    "land.mjs": "c4459b77a59e969b7006016644140fc386bbfd21601d3eea11f5fe5a07f71687",
+    "chunk-v183.mjs": "ab5695a30a5b09bfd05676f0594145d4a5946fe0d8872e9f8f565e00cd75ecc8",
+    "chunk-worker-v183.mjs": "2afcbe315bef776998f62df8f0ac771d2c35f856db44ae0fb7789fa8a2725314",
+    "collision-bands-v185.mjs": "6f957dcab74c5704254bc5678574cb97883f99ac5bb8f5bfbd8f9c1b79b64882",
+    "suspension-v9.mjs": "d0c8df2591f960c9771bf77b6be8cb0196c6ab8391cd14018cc428fb07ed2712",
+    "reflections-v18.mjs": "afc44c3daca4b0116a52b0d0c9b723870789129b5c1e4178798dca4b82c780ed",
+    "camera-rig.mjs": "4c8c8089a24a456ab7cf8b8adec5dd0082eee53cbf8988dd19998a782981dd3f",
+    "free-look.mjs": "a0e0ac539951997b6f6aa61ea3e75d91d7c863e8ee8cdd43e91c4c1a4e113c31",
+    "car-specs.json": "aed0bb2f4c7827c1208029780b3cb79e3416b9933226b3a1c526577ebc232953",
+    "cars/crew-cab-pickup.glb": "3e6b82e1ab3d26f1ef4c0d0cbeaa3a4d7f5e8a67cda488c9ca4a1f5d20b9c33a",
+    "cars/wedge-supercar.glb": "8ea3f75dcbc2275ae1efc92a2ec186f546f8569de6461288609534e587990374",
+    "cars/supercharged-street-machine.glb": "db962f45f112625386b0a9e5c1c0ffa688b5314ca74cfedd12fa4a2ecdcd73ac",
+    "cars/super-saloon.glb": "9ee69983e65069f5b413ace6c97afedc78fef66ff32a3670ca20eb2fcf3d7ddd",
+    "cars/soft-top-4x4.glb": "3cb7e559f66b662ba5cec86fa4775a6ff434b98ddfcae9b1c631bd18cc9219c6",
+    "cars/widebody-drift-coupe.glb": "835cf7e7fa31843d1d34e278928859f6eb83966b8b7bc0c2d40ccd1cc5b9a533"
+  },
+  "newPhysicsTests": 48,
+  "liveryCount": 30,
+  "hdrCount": 12,
+  "surfaceComparison": [
+    {
+      "surface": "Meadow",
+      "sport": {
+        "meanPeakSideslipDeg": 3.8140870571180674,
+        "meanPeakRearSlip": 0.4557882348696391
+      },
+      "drift": {
+        "meanPeakSideslipDeg": 6.836643177729335,
+        "meanPeakRearSlip": 1.113312045733134
+      }
+    },
+    {
+      "surface": "Asphalt",
+      "sport": {
+        "meanPeakSideslipDeg": 2.4945819497738686,
+        "meanPeakRearSlip": 0.69153793156147
+      },
+      "drift": {
+        "meanPeakSideslipDeg": 10.360924444149195,
+        "meanPeakRearSlip": 1.252965768178304
+      }
+    },
+    {
+      "surface": "Gravel",
+      "sport": {
+        "meanPeakSideslipDeg": 2.53276301705323,
+        "meanPeakRearSlip": 0.46640213827292126
+      },
+      "drift": {
+        "meanPeakSideslipDeg": 10.421622144256355,
+        "meanPeakRearSlip": 1.1648750801881154
+      }
+    },
+    {
+      "surface": "Mud",
+      "sport": {
+        "meanPeakSideslipDeg": 11.212421884894777,
+        "meanPeakRearSlip": 0.8600296775499979
+      },
+      "drift": {
+        "meanPeakSideslipDeg": 14.83990108162255,
+        "meanPeakRearSlip": 1.1649579405784607
+      }
+    }
+  ],
+  "network": {
+    "status": "PASS",
+    "players": [
+      {
+        "name": "PC",
+        "gates": 8,
+        "finishMs": 14357
+      },
+      {
+        "name": "Mobile",
+        "gates": 8,
+        "finishMs": 14357
+      }
+    ],
+    "poseUpdates": 242,
+    "transport": "Actual HTTP POST and two SSE streams",
+    "checks": [
+      "room creation",
+      "room join",
+      "room capacity",
+      "private tokens",
+      "host-only invitation",
+      "accept countdown",
+      "invalid grid rejection",
+      "teleport rejection",
+      "ordered checkpoint progression",
+      "finish results"
+    ]
+  },
+  "legacyTests": [
+    "test-jolt.mjs",
+    "test-ride-v11.mjs",
+    "test-v18.mjs",
+    "test-v12.mjs",
+    "test-v182.mjs",
+    "test-v186.mjs"
+  ],
+  "browser": {
+    "status": "unverified",
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:18720/?webgl\nCall log:\n  - navigating to \"http://127.0.0.1:18720/?webgl\", waiting until \"load\"\n",
+    "errors": []
+  },
+  "htmlIdChecks": {
+    "unique": 73,
+    "missing": []
+  },
+  "knownLimitations": [
+    "No actual GPU/browser execution",
+    "No real PC/mobile internet cross-play test",
+    "Client authoritative vehicle physics; ghost remote vehicles",
+    "No internet deployment, persistent sessions or production anti-cheat",
+    "No literal zero tyre slip guarantee",
+    "Cropped prior game screenshot for cover",
+    "Synthesized engine audio and particle/material rain"
+  ]
+}

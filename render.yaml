@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: verdant-roads
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: node --check server.mjs && node --check rooms.mjs
+    startCommand: node server.mjs
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: VERDANT_HOST
+        value: 0.0.0.0

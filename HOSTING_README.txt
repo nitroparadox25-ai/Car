@@ -1,0 +1,9 @@
+VERDANT ROADS GRAND TOUR — RENDER HOSTING CANDIDATE
+
+Upload the CONTENTS of this extracted directory to a new private GitHub repository. Keep the folder layout unchanged and include render.yaml. Connect that repository in Render > New > Blueprint. Review the free plan and Singapore region, then deploy. Alternatively create a Web Service with Node runtime, build command: node --check server.mjs && node --check rooms.mjs ; start command: node server.mjs ; health check: /healthz. Render sets PORT automatically. Node 22.16.0 is pinned in the blueprint. All browser dependencies are vendored; npm installation is unnecessary.
+
+Open the actual HTTPS address shown in Render. Both players visit the same URL, choose Play with friends, create/join using a room code, and invite/accept a race. No local PC needs to stay running. Test different networks and devices before publishing. Use the same service instance for the game and room state. The free service can sleep and restart; rooms are in memory and reset on restart. This is a public testing candidate, not a production-scale or anti-cheat validated service. Bandwidth and compute limits apply; paid services may incur fees. Do not add replicas without shared state.
+
+Hosting changes: PORT support, 0.0.0.0 binding on hosted instances, health check, static asset allowlist, streaming compression instead of blocking gzip/cache, one-hour asset caching, same-origin API checks and one SSE stream per session. This does not add public abuse rate limiting, persistent sessions or full authentication. Game graphics and physics are unchanged. Original asset attribution remains in licenses/CREDITS.txt.
+
+Local smoke test passed: health, HTML, main JS, Three runtime, GLB, JSON and CSS requests; server source inaccessible; foreign Origin rejected; two-client room creation/join and initial SSE delivery. No live hosting account was connected; no public deployment was performed.

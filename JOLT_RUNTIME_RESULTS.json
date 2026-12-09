@@ -1,0 +1,109 @@
+{
+  "status": "PASS: actual Jolt WASM smoke tests",
+  "tests": [
+    {
+      "car": "supercharged-street-machine",
+      "handbrakeEntryKmh": 86.8507388597054,
+      "handbrakeExitKmh": 76.58745907038482,
+      "peakRearSlip": 1,
+      "peakFrontSlip": 0.0016667534364387393,
+      "settledY": 0.000012516975402832031,
+      "accelKmh": 86.63537008264308,
+      "leftYawRad": 0.17057910365892373,
+      "brakingKmh": 76.58745907038482,
+      "status": "PASS"
+    },
+    {
+      "car": "widebody-drift-coupe",
+      "handbrakeEntryKmh": 86.42734802846125,
+      "handbrakeExitKmh": 75.1815571180151,
+      "peakRearSlip": 1,
+      "peakFrontSlip": 0.0016668053576722741,
+      "settledY": 0.000003993511199951172,
+      "accelKmh": 85.27829061549099,
+      "leftYawRad": 0.1865506048604906,
+      "brakingKmh": 75.1815571180151,
+      "status": "PASS"
+    },
+    {
+      "car": "soft-top-4x4",
+      "handbrakeEntryKmh": 66.28976798780957,
+      "handbrakeExitKmh": 56.11002659084443,
+      "peakRearSlip": 1,
+      "peakFrontSlip": 0.02113417536020279,
+      "settledY": -0.0009580254554748535,
+      "accelKmh": 66.27153735062298,
+      "leftYawRad": 0.20029262601910977,
+      "brakingKmh": 56.11002659084443,
+      "status": "PASS"
+    },
+    {
+      "car": "wedge-supercar",
+      "handbrakeEntryKmh": 107.4028723254342,
+      "handbrakeExitKmh": 93.03374605842424,
+      "peakRearSlip": 1,
+      "peakFrontSlip": 0.0016667410964146256,
+      "settledY": 0.000003874301910400391,
+      "accelKmh": 110.19912618291399,
+      "leftYawRad": 0.15944041200116535,
+      "brakingKmh": 93.03374605842424,
+      "status": "PASS"
+    },
+    {
+      "car": "crew-cab-pickup",
+      "handbrakeEntryKmh": 63.28620361513608,
+      "handbrakeExitKmh": 53.072279407931624,
+      "peakRearSlip": 1,
+      "peakFrontSlip": 0.0016668542521074414,
+      "settledY": 0.00040346384048461914,
+      "accelKmh": 63.27081647322715,
+      "leftYawRad": 0.21695068303799175,
+      "brakingKmh": 53.072279407931624,
+      "status": "PASS"
+    },
+    {
+      "car": "super-saloon",
+      "handbrakeEntryKmh": 82.51098471577879,
+      "handbrakeExitKmh": 71.36897735137147,
+      "peakRearSlip": 1,
+      "peakFrontSlip": 0.0426705963909626,
+      "settledY": 0.000008463859558105469,
+      "accelKmh": 82.27427553757235,
+      "leftYawRad": 0.19998391247611585,
+      "brakingKmh": 71.36897735137147,
+      "status": "PASS"
+    },
+    {
+      "collision": "solid wall",
+      "finalZ": 21.441953659057617,
+      "status": "PASS"
+    },
+    {
+      "road": "actual generated incline",
+      "stationaryDriftMetres": 0.00016369063323517396,
+      "verticalRangeMetres": 0.000095367431640625,
+      "status": "PASS"
+    },
+    {
+      "surface": "asphalt",
+      "entryKmh": 156.6820536997903,
+      "exitKmh": 119.98592511199341,
+      "resistanceN": 1048.9744043173398,
+      "status": "PASS"
+    },
+    {
+      "surface": "meadow",
+      "entryKmh": 156.5568253796554,
+      "exitKmh": 106.86265301303027,
+      "resistanceN": 7113.206445927512,
+      "status": "PASS"
+    },
+    {
+      "surface": "mud",
+      "entryKmh": 156.5335902245491,
+      "exitKmh": 102.70590106627193,
+      "resistanceN": 10044.549023292016,
+      "status": "PASS"
+    }
+  ]
+}
