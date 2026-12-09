@@ -18,3 +18,6 @@ export function sportCommands(cmd,local,slips,ground){
  }
  return {...cmd,throttle,brake,handbrake:0};
 }
+
+// Compatibility export for old cached importers only; never enables drifting.
+export function driftCommands(cmd,local,slips){return sportCommands({...cmd,brake:Math.max(Number(cmd.brake)||0,Number(cmd.handbrake)||0),handbrake:0},local,slips,{contact:1});}

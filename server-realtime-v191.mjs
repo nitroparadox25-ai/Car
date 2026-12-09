@@ -2,7 +2,7 @@ import {WebSocketServer} from './server-deps/ws/wrapper.mjs';
 // Room control remains on the existing HTTP API. Only motion and snapshots use WS.
 export function attachRealtime(server,{rooms,state,acceptPose}){
   const sockets=new Map();const wss=new WebSocketServer({noServer:true,maxPayload:4096,perMessageDeflate:false,clientTracking:true});
-  const send=(ws,data)=>{if(ws.readyState!==1)return;if(ws.bufferedAmount>8192){ws.terminate();return;}ws.send(JSON.stringify(data),e=>{if(e)ws.terminate();});};
+  const send=(ws,data)=>{if(ws.readyState!==1)return;if(ws.bufferedAmount>8192){ws.terminate();return;}if(data.type==='state'&&ws.bufferedAmount>2048)return;ws.send(JSON.stringify(data),e=>{if(e)ws.terminate();});};
   function upgrade(req,socket,head){let u;try{u=new URL(req.url,'http://localhost');}catch{socket.destroy();return;}if(u.pathname!=='/api/realtime'){socket.destroy();return;}
     const allowed=process.env.RENDER_EXTERNAL_URL||((req.headers['x-forwarded-proto']==='https'?'https':'http')+'://'+req.headers.host);
     if((req.headers.origin&&req.headers.origin!==allowed)||wss.clients.size>=1024){socket.end('HTTP/1.1 403 Forbidden\r\nConnection: close\r\n\r\n');return;}
@@ -19,6 +19,6 @@ export function attachRealtime(server,{rooms,state,acceptPose}){
   });
   const heartbeat=setInterval(()=>{for(const ws of wss.clients){if(!ws.alive){ws.terminate();continue;}ws.alive=false;ws.ping();}for(const [p,ws] of sockets){if(![...rooms.values()].some(r=>r.players.includes(p)))ws.close(4001,'Room expired');}},15000);heartbeat.unref();
   function publish(r,snapshot){for(const p of r.players){const ws=sockets.get(p);if(ws)send(ws,{type:'state',room:snapshot});}}
-  function close(){clearInterval(heartbeat);server.off('upgrade',upgrade);for(const ws of wss.clients)ws.terminate();wss.close();sockets.clear();}
+  let closed=false;function close(){if(closed)return;closed=true;clearInterval(heartbeat);server.off('upgrade',upgrade);for(const ws of wss.clients)ws.terminate();wss.close();sockets.clear();}
   server.once('close',close);return {publish,close};
 }

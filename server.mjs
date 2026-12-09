@@ -12,7 +12,7 @@ const types={'.html':'text/html','.css':'text/css','.js':'text/javascript','.mjs
 export async function serve(port=0){
  let multiplayer;const server=http.createServer(async(req,res)=>{try{
    const uri=new URL(req.url,'http://localhost');res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Referrer-Policy','no-referrer');
-   if(uri.pathname==='/healthz'){res.writeHead(200,{'Content-Type':'application/json','Cache-Control':'no-store'});res.end('{"ok":true}');return;}
+   if(uri.pathname==='/healthz'){res.writeHead(200,{'Content-Type':'application/json','Cache-Control':'no-store'});res.end('{"ok":true,"version":"19.1.1"}');return;}
    if(uri.pathname.startsWith('/api/')){
      const origin=req.headers.origin;const allowed=process.env.RENDER_EXTERNAL_URL||((req.headers['x-forwarded-proto']==='https'?'https':'http')+'://'+req.headers.host);
      if(origin&&origin!==allowed){res.writeHead(403,{'Content-Type':'application/json'});res.end('{"error":"Origin not allowed"}');return;}
@@ -27,7 +27,7 @@ export async function serve(port=0){
    if(!file.startsWith(root+path.sep)||!(publicRoot||publicFile||['index.html','grandtour.css','car-specs.json','liveries.json'].includes(normalized))){res.writeHead(404);res.end();return;}
    const st=await stat(file);if(!st.isFile())throw Error('folder');
    const ext=path.extname(file),gzip=['.html','.css','.js','.mjs','.json','.hdr','.glb','.txt'].includes(ext)&&/\bgzip\b/.test(req.headers['accept-encoding']||'');
-   const headers={'Content-Type':types[ext]||'application/octet-stream','Cache-Control':publicRoot?'public, max-age=3600':'no-cache','Vary':'Accept-Encoding',...(gzip?{'Content-Encoding':'gzip'}:{'Content-Length':st.size})};
+   const headers={'Content-Type':types[ext]||'application/octet-stream','Cache-Control':publicRoot?'public, max-age=3600':'no-store','Vary':'Accept-Encoding',...(gzip?{'Content-Encoding':'gzip'}:{'Content-Length':st.size})};
    res.writeHead(200,headers);if(req.method==='HEAD'){res.end();return;}
    const source=createReadStream(file);if(gzip)await pipeline(source,createGzip({level:4}),res);else await pipeline(source,res);
  }catch{if(!res.headersSent){res.writeHead(404);res.end('File unavailable');}else if(!res.destroyed)res.destroy();}});multiplayer=attachRooms(server);await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(port,process.env.VERDANT_HOST||(process.env.PORT?'0.0.0.0':'127.0.0.1'),resolve)});

@@ -19,7 +19,7 @@ export function advanceDriver(s,input,local,dt,config){
  // Limit slew relative to available steering angle, not full lock.
  const available=Math.max(.035,Math.min(1,limit/maxAngle));
  const rate=available*(raw?(Math.sign(target)!==Math.sign(s.steer)?5.8:4.0):6.5);
- s.steer+=clamp(target-s.steer,-rate*dt,rate*dt);if(Math.abs(s.steer)<1e-5)s.steer=0;
+ s.steer+=clamp(target-s.steer,-rate*dt,rate*dt);s.steer=clamp(s.steer,-limit/maxAngle,limit/maxAngle);if(Math.abs(s.steer)<1e-5)s.steer=0;
  return {throttle:s.throttle,brake,handbrake,steer:s.steer,hold:s.hold,requested:req};
 }
 // Original simcade targets. Softer ride and lower anti-roll rates allow real chassis motion.
