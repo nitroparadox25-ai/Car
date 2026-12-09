@@ -1,7 +1,20 @@
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
-export const MODES=['sport','drift'];
-export function modeInput(input,mode){return mode==='sport'?{...input,brake:input.brake||input.handbrake,handbrake:false}:input;}
-export function sportAssist(local,ground,mass,grip,dt,upDot){if(ground.contact<.75||upDot<.75)return 0;const v=Math.hypot(local.x,local.z);if(v<1.0)return 0;const angle=Math.atan2(Math.abs(local.x),Math.max(2,Math.abs(local.z)));const gain=clamp((angle-.025)/.10,0,1);return -Math.sign(local.x)*Math.min(mass*Math.abs(local.x)*gain*7.0,mass*9.81*clamp(grip,.3,1.3)*.42,Math.abs(local.x)*mass/dt*.2);}
-export function driftCommands(cmd,local,slips){if(cmd.handbrake)return {...cmd,brake:0};const slip=Math.max(0,...slips.driven.map(w=>Math.abs(w.long||0)));return {...cmd,throttle:cmd.throttle*(1-clamp((slip-.65)*.5,0,.45))};}
-
-export function sportCommands(cmd,local,slips,ground){let brake=cmd.brake,throttle=cmd.throttle;const speed=Math.hypot(local.x,local.z);if(speed>1.5&&brake&&!cmd.hold){const lock=Math.max(0,...slips.all.map(w=>Math.abs(w.long||0)));brake*=1-clamp((lock-.16)*1.1,0,.76);if(Number.isFinite(ground.limit))brake=Math.min(brake,.55);}if(throttle&&speed>1.8){const slip=Math.max(0,...slips.driven.map(w=>Math.abs(w.long||0)));throttle*=1-clamp((slip-.18)*1.5,0,.75);}return {...cmd,throttle,brake};}
+export const MODES=['sport'];
+export function modeInput(input){return {...input,mode:'sport',brake:!!(input.brake||input.handbrake),handbrake:false};}
+// Grip-oriented arcade assistance: grounded, bounded, and strictly opposes lateral motion.
+export function sportAssist(local,ground,mass,grip,dt,upDot){
+ if(ground.contact<.75||upDot<.75||!(dt>0))return 0;
+ const speed=Math.hypot(local.x,local.z);if(speed<.65)return 0;
+ const slip=Math.atan2(Math.abs(local.x),Math.max(1.5,Math.abs(local.z)));
+ const gate=clamp((slip-.008)/.055,0,1),force=mass*Math.abs(local.x)*gate*12;
+ const capacity=mass*9.81*clamp(grip,.25,1.3)*.65*ground.contact;
+ return -Math.sign(local.x)*Math.min(force,capacity,Math.abs(local.x)*mass/dt*.24);
+}
+export function sportCommands(cmd,local,slips,ground){
+ let {brake,throttle}=cmd;const speed=Math.hypot(local.x,local.z),side=Math.atan2(Math.abs(local.x),Math.max(2,Math.abs(local.z)));
+ if(ground.contact>=.5&&speed>1.5){
+  if(brake&&!cmd.hold){const lock=Math.max(0,...slips.all.map(w=>Math.abs(w.long||0)));brake*=1-clamp((lock-.12)*1.35,0,.72);}
+  if(throttle){const spin=Math.max(0,...slips.driven.map(w=>Math.abs(w.long||0)));throttle*=1-clamp((spin-.12)*1.8,0,.76);throttle*=1-clamp((side-.035)*4,0,.82);throttle*=1-clamp(Math.abs(cmd.steer)*speed*.045,0,.46);}
+ }
+ return {...cmd,throttle,brake,handbrake:0};
+}
