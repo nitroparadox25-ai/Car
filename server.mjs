@@ -12,7 +12,7 @@ const types={'.html':'text/html','.css':'text/css','.js':'text/javascript','.mjs
 export async function serve(port=0){
  let multiplayer;const server=http.createServer(async(req,res)=>{try{
    const uri=new URL(req.url,'http://localhost');res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Referrer-Policy','no-referrer');
-   if(uri.pathname==='/healthz'){res.writeHead(200,{'Content-Type':'application/json','Cache-Control':'no-store'});res.end('{"ok":true,"version":"21.0.0"}');return;}
+   if(uri.pathname==='/healthz'){res.writeHead(200,{'Content-Type':'application/json','Cache-Control':'no-store'});res.end('{"ok":true,"version":"22.0.0"}');return;}
    if(uri.pathname.startsWith('/api/')){
      const origin=req.headers.origin;const allowed=process.env.RENDER_EXTERNAL_URL||((req.headers['x-forwarded-proto']==='https'?'https':'http')+'://'+req.headers.host);
      if(origin&&origin!==allowed){res.writeHead(403,{'Content-Type':'application/json'});res.end('{"error":"Origin not allowed"}');return;}

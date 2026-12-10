@@ -1,11 +1,14 @@
+import {patchProxyShader} from './classic-v22.mjs';
 import * as T from './vendor/three.webgpu.js';
 import {attribute,positionGeometry,cameraPosition,vec2,vec3,vec4,atan,sin,cos,floor,mod,varying,uv,texture,clamp,max,float} from './vendor/three.tsl.js';
 const TAU=2*Math.PI;
 export const PROXY_LAYOUT=Object.freeze({tree:{cols:4,rows:4,w:144,h:192,pad:16,half:.39,bottom:-.02,top:1.04},grass:{cols:16,rows:4,w:96,h:96,pad:16,half:.62,bottom:-.68,top:.68}});
 // World-aligned billboard and atlas indexing are evaluated for the camera of EACH render pass.
 // Instances stay static; only the vertex shader rotates their two triangles. The texture stores albedo, not sunlight.
-export function proxyMaterial(kind,atlas){
- const l=PROXY_LAYOUT[kind],isGrass=kind==='grass',origin=attribute('proxyOrigin','vec3'),shape=attribute('proxyShape','vec3');
+export function proxyMaterial(kind,atlas,classic=false){
+ const l=PROXY_LAYOUT[kind];
+ if(classic){const m=new T.MeshStandardMaterial({map:atlas,roughness:.96,metalness:0,alphaTest:kind==='grass'?.32:.43,side:T.FrontSide});m.onBeforeCompile=shader=>patchProxyShader(shader,kind,l);m.customProgramCacheKey=()=>`verdant-v22-proxy-${kind}`;return m;}
+ const isGrass=kind==='grass',origin=attribute('proxyOrigin','vec3'),shape=attribute('proxyShape','vec3');
  const delta=cameraPosition.sub(origin),yaw=atan(delta.x,delta.z),cy=cos(yaw),sy=sin(yaw),angle=mod(floor(yaw.sub(shape.z).mul(16/TAU).add(.5)).add(32),16);
  const elev=isGrass?clamp(atan(delta.y,max(delta.x.mul(delta.x).add(delta.z.mul(delta.z)).sqrt(),.001)),0,Math.PI/4):float(0);
  const elIndex=isGrass?floor(elev.mul(12/Math.PI).add(.5)):float(0);
@@ -20,7 +23,7 @@ export function proxyMaterial(kind,atlas){
  const m=new T.MeshStandardNodeMaterial({roughness:.96,metalness:0,alphaTest:kind==='grass'?.32:.43,side:T.FrontSide});
  m.positionNode=world;m.colorNode=sample.mul(vec4(varying(attribute('proxyTint','vec3')),1));return m;
 }
-export async function loadProxyMaterials(){const loader=new T.TextureLoader();const mats={};try{await Promise.all(['tree','grass'].map(async kind=>{const tex=await loader.loadAsync('./assets/'+kind+'-impostor-v21.png');tex.colorSpace=T.SRGBColorSpace;tex.anisotropy=2;tex.wrapS=tex.wrapT=T.ClampToEdgeWrapping;mats[kind]=proxyMaterial(kind,tex);}));return mats;}catch(e){for(const m of Object.values(mats))m.dispose();throw e;}}
+export async function loadProxyMaterials(classic=false){const loader=new T.TextureLoader();const mats={};try{await Promise.all(['tree','grass'].map(async kind=>{const tex=await loader.loadAsync('./assets/'+kind+'-impostor-v21.png');tex.colorSpace=T.SRGBColorSpace;tex.anisotropy=2;tex.wrapS=tex.wrapT=T.ClampToEdgeWrapping;mats[kind]=proxyMaterial(kind,tex,classic);}));return mats;}catch(e){for(const m of Object.values(mats))m.dispose();throw e;}}
 export function makeProxy(kind,records,material){
  const l=PROXY_LAYOUT[kind],geo=new T.InstancedBufferGeometry(),p=[-l.half,l.bottom,0,l.half,l.bottom,0,-l.half,l.top,0,l.half,l.top,0];
  geo.setAttribute('position',new T.Float32BufferAttribute(p,3));geo.setAttribute('uv',new T.Float32BufferAttribute([0,0,1,0,0,1,1,1],2));geo.setAttribute('normal',new T.Float32BufferAttribute([0,1,0,0,1,0,0,1,0,0,1,0],3));geo.setIndex([0,1,2,2,1,3]);
