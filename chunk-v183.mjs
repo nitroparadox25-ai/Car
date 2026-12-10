@@ -1,3 +1,4 @@
+import {terrainTint} from './universal-v23.mjs';
 import {meadowBands} from './collision-bands-v185.mjs';
 import {CHUNK,center,slope,meshHeight,surfaceKind,noise,hash,smooth,elevation,surfaceParts,markings,railSegments} from './land.mjs';
 import {compactRegion} from './performance-v182.mjs';
@@ -10,6 +11,7 @@ return {tree,grass,rocks};
 export function prepareChunk(k){
  const parts=surfaceParts(k).map(compactRegion);
  for(const i of [0,3]){const p=parts[i],n=new Float32Array(p.pos.length);for(let j=0;j<p.pos.length;j+=3){const x=Math.fround(p.pos[j]),z=Math.fround(p.pos[j+2]);const dx=(elevation(x+.4,z)-elevation(x-.4,z))/.8,dz=(elevation(x,z+.4)-elevation(x,z-.4))/.8;const inv=1/Math.sqrt(dx*dx+1+dz*dz);n[j]=-dx*inv;n[j+1]=inv;n[j+2]=-dz*inv;}p.normal=n;}
+ terrainTint(parts[0]);
  parts[0].bands=meadowBands(parts[0]);
  return {parts,markings:markings(k),vegetation:vegetationRecords(k),rails:railSegments(k)};
 }

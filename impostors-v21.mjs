@@ -7,7 +7,7 @@ export const PROXY_LAYOUT=Object.freeze({tree:{cols:4,rows:4,w:144,h:192,pad:16,
 // Instances stay static; only the vertex shader rotates their two triangles. The texture stores albedo, not sunlight.
 export function proxyMaterial(kind,atlas,classic=false){
  const l=PROXY_LAYOUT[kind];
- if(classic){const m=new T.MeshStandardMaterial({map:atlas,roughness:.96,metalness:0,alphaTest:kind==='grass'?.32:.43,side:T.FrontSide});m.onBeforeCompile=shader=>patchProxyShader(shader,kind,l);m.customProgramCacheKey=()=>`verdant-v22-proxy-${kind}`;return m;}
+ if(classic){const m=new T.MeshStandardMaterial({map:atlas,roughness:.96,metalness:0,alphaTest:kind==='grass'?.22:.30,side:T.FrontSide});m.onBeforeCompile=shader=>patchProxyShader(shader,kind,l);m.customProgramCacheKey=()=>`verdant-v22-proxy-${kind}`;return m;}
  const isGrass=kind==='grass',origin=attribute('proxyOrigin','vec3'),shape=attribute('proxyShape','vec3');
  const delta=cameraPosition.sub(origin),yaw=atan(delta.x,delta.z),cy=cos(yaw),sy=sin(yaw),angle=mod(floor(yaw.sub(shape.z).mul(16/TAU).add(.5)).add(32),16);
  const elev=isGrass?clamp(atan(delta.y,max(delta.x.mul(delta.x).add(delta.z.mul(delta.z)).sqrt(),.001)),0,Math.PI/4):float(0);
@@ -20,7 +20,7 @@ export function proxyMaterial(kind,atlas,classic=false){
  const tile=varying(vec2(col,float(l.rows-1).sub(row)));
  const texUV=tile.mul(vec2(W,H)).add(vec2(l.pad+.5,l.pad+.5)).add(uv().mul(vec2(l.w-1,l.h-1))).div(vec2(W*l.cols,H*l.rows));
  const sample=texture(atlas,texUV);
- const m=new T.MeshStandardNodeMaterial({roughness:.96,metalness:0,alphaTest:kind==='grass'?.32:.43,side:T.FrontSide});
+ const m=new T.MeshStandardNodeMaterial({roughness:.96,metalness:0,alphaTest:kind==='grass'?.22:.30,side:T.FrontSide});
  m.positionNode=world;m.colorNode=sample.mul(vec4(varying(attribute('proxyTint','vec3')),1));return m;
 }
 export async function loadProxyMaterials(classic=false){const loader=new T.TextureLoader();const mats={};try{await Promise.all(['tree','grass'].map(async kind=>{const tex=await loader.loadAsync('./assets/'+kind+'-impostor-v21.png');tex.colorSpace=T.SRGBColorSpace;tex.anisotropy=2;tex.wrapS=tex.wrapT=T.ClampToEdgeWrapping;mats[kind]=proxyMaterial(kind,tex,classic);}));return mats;}catch(e){for(const m of Object.values(mats))m.dispose();throw e;}}
