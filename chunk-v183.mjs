@@ -4,7 +4,7 @@ import {CHUNK,center,slope,meshHeight,surfaceKind,noise,hash,smooth,elevation,su
 import {compactRegion} from './performance-v182.mjs';
 export function vegetationRecords(k){let tree=[],grass=[],rocks=[];let z0=k*CHUNK;
 for(let z=z0+3;z<z0+CHUNK;z+=7)for(let d=-440;d<440;d+=8){let z1=z+hash(d,z,2)*6,x=center(z1)+d+hash(d,z,3)*5;if(Math.abs(x-center(z1))<13||surfaceKind(x,z1)===3)continue;let n=noise(x/100,z1/115);if(n<.57||hash(d,z,7)>smooth(.51,.85,n)*.68)continue;let h=6+hash(d,z,9)*12,y=meshHeight(x,z1),c=.74+hash(d,z,10)*.35;tree.push({x,y,z:z1,s:h*(.8+hash(d,z,11)*.35),h,a:hash(d,z,5)*6.28,c:[c*.91,c,c*.88]})}
-for(let z=z0+.4;z<z0+CHUNK;z+=.85){for(let sign of [-1,1])for(let d=5.2;d<32;d+=d<14?.72:1.7){let z1=z+.65*hash(Math.floor(d*10)*sign,Math.floor(z*10),3),x=center(z1)+sign*(d+.58*hash(Math.floor(d*10),Math.floor(z*10),8));if(Math.abs(x-center(z1))<5*Math.sqrt(1+slope(z1)**2)||surfaceKind(x,z1)===3)continue;if(hash(Math.floor(x*10),Math.floor(z*10),2)>.94)continue;let s=.67+hash(Math.floor(x*10),Math.floor(z*10),4)*1.20;grass.push({x,y:meshHeight(x,z1)-.015,z:z1,a:hash(Math.floor(x*10),Math.floor(z*10),5)*6.28,s,c:[.70+.25*hash(d,z),.77+.21*hash(d,z,6),.50+.28*hash(d,z,7)]})}}
+// 3D grass disabled globally; ground textures remain unchanged.
 for(let i=0;i<18;i++){let z=z0+hash(k,i,5)*CHUNK,d=(hash(k,i,4)-.5)*240;if(Math.abs(d)<10)continue;let x=center(z)+d;if(surfaceKind(x,z)===3)continue;let s=.3+hash(k,i,3)*1.6;rocks.push({x,y:elevation(x,z)+s*.1,z,s,h:s*.55,a:hash(k,i,8)*6.28,c:[.78,.83,.76]})}
 return {tree,grass,rocks};
 }

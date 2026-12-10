@@ -23,7 +23,7 @@ export function proxyMaterial(kind,atlas,classic=false){
  const m=new T.MeshStandardNodeMaterial({roughness:.96,metalness:0,alphaTest:kind==='grass'?.22:.30,side:T.FrontSide});
  m.positionNode=world;m.colorNode=sample.mul(vec4(varying(attribute('proxyTint','vec3')),1));return m;
 }
-export async function loadProxyMaterials(classic=false){const loader=new T.TextureLoader();const mats={};try{await Promise.all(['tree','grass'].map(async kind=>{const tex=await loader.loadAsync('./assets/'+kind+'-impostor-v21.png');tex.colorSpace=T.SRGBColorSpace;tex.anisotropy=2;tex.wrapS=tex.wrapT=T.ClampToEdgeWrapping;mats[kind]=proxyMaterial(kind,tex,classic);}));return mats;}catch(e){for(const m of Object.values(mats))m.dispose();throw e;}}
+export async function loadProxyMaterials(classic=false){const loader=new T.TextureLoader();const mats={};try{await Promise.all(['tree'].map(async kind=>{const tex=await loader.loadAsync('./assets/'+kind+'-impostor-v21.png');tex.colorSpace=T.SRGBColorSpace;tex.anisotropy=2;tex.wrapS=tex.wrapT=T.ClampToEdgeWrapping;mats[kind]=proxyMaterial(kind,tex,classic);}));return mats;}catch(e){for(const m of Object.values(mats))m.dispose();throw e;}}
 export function makeProxy(kind,records,material){
  const l=PROXY_LAYOUT[kind],geo=new T.InstancedBufferGeometry(),p=[-l.half,l.bottom,0,l.half,l.bottom,0,-l.half,l.top,0,l.half,l.top,0];
  geo.setAttribute('position',new T.Float32BufferAttribute(p,3));geo.setAttribute('uv',new T.Float32BufferAttribute([0,0,1,0,0,1,1,1],2));geo.setAttribute('normal',new T.Float32BufferAttribute([0,1,0,0,1,0,0,1,0,0,1,0],3));geo.setIndex([0,1,2,2,1,3]);
