@@ -4,7 +4,7 @@ import {UNIVERSAL,universalRatio,universalProxy,terrainTint,warmActive} from './
 import {prepareChunk} from './chunk-v183.mjs';
 import {loadCar} from './glb.mjs';
 import * as T from './vendor/three.webgpu.js';
-for(const [w,h,dpr] of [[390,844,3],[844,390,3],[1920,1080,1],[2560,1440,2],[1366,768,1]]){const r=universalRatio(w,h,dpr);assert(r>0&&r<=1.25);assert(w*h*r*r<=1400000+1e-6);}
+for(const [w,h,dpr] of [[390,844,3],[844,390,3],[1920,1080,1],[2560,1440,2],[1366,768,1]]){const r=universalRatio(w,h,dpr);assert(r>0&&r<=3);assert(w*h*r*r<=2073600+1e-6);}
 assert.equal(universalProxy('tree',false,0,1000,10,58),false);assert.equal(universalProxy('tree',false,1,1000,10,58),true);assert.equal(universalProxy('grass',false,1,1000,1,58),true);assert.equal(universalProxy('tree',false,2,10,10,58),false);assert.equal(universalProxy('tree',false,2,1000,10,58,false),false);
 const p={pos:[0,40,0,100,200,100],normal:[0,1,0,0,.2,0],color:[.6,.7,.35,.6,.7,.35],idx:[0,1]};const orig=structuredClone(p);terrainTint(p);assert.deepEqual(p.pos,orig.pos);assert.deepEqual(p.idx,orig.idx);assert.deepEqual(p.normal,orig.normal);assert(p.color.every(v=>v>=0&&v<=1));assert(p.color[4]<orig.color[4]);
 for(const k of [-2,0,3,9]){const c=prepareChunk(k);assert(c.parts[0].color.every(v=>Number.isFinite(v)&&v>=0&&v<=1));assert(c.parts[0].normal.length===c.parts[0].pos.length);assert(c.parts[0].bands.length>0);}

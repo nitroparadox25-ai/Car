@@ -1,5 +1,5 @@
 // Common visual policy. Hardware class is telemetry only; no hidden visual downgrade.
-export const UNIVERSAL=Object.freeze({name:'Universal High',pixels:1400000,min:.6,max:1.25,shadow:1024,shadows:true,reflections:false,aa:false,aniso:8,far:3400,near:48,mid:120,grassNear:28,grassMid:110});
+export const UNIVERSAL=Object.freeze({name:'Universal High',pixels:2073600,min:.6,max:3,shadow:1024,shadows:false,reflections:false,aa:true,aniso:8,far:3400,near:48,mid:120,grassNear:28,grassMid:110});
 export const REFERENCE_HEIGHT=540;
 export function universalRatio(w,h,dpr){return Math.min(Math.max(1,dpr||1),UNIVERSAL.max,Math.sqrt(UNIVERSAL.pixels/Math.max(1,w*h)));}
 // Screen-space decision uses a common angular reference, not device-specific resolution.
